@@ -5,21 +5,21 @@
 class Naminator < Formula
   desc "Bulk-rename w/ EXIF metadata"
   homepage "https://github.com/babarot/naminator"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/babarot/naminator/releases/download/v0.3.0/naminator_Darwin_x86_64.zip"
-      sha256 "4f9a1bf58e22bc6bcc6f3b6adbe62c8d38c7e7065f3e3428ca77887747f27c4d"
+      url "https://github.com/babarot/naminator/releases/download/v0.3.1/naminator_Darwin_x86_64.zip"
+      sha256 "b3886272c5d7397901f44788163b8ce2338e3c1c04daa2e90f7ffee0864cfebe"
 
       define_method(:install) do
         bin.install "naminator"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/babarot/naminator/releases/download/v0.3.0/naminator_Darwin_arm64.zip"
-      sha256 "dd495d3c792ba9c6eb19afabb107d3b3522a03a3392ed1f737e585c39f7e391a"
+      url "https://github.com/babarot/naminator/releases/download/v0.3.1/naminator_Darwin_arm64.zip"
+      sha256 "08d02fb6b5b4169d412b8977680c11643028fe0da03f0f6d5c51d47698cb3642"
 
       define_method(:install) do
         bin.install "naminator"
@@ -29,15 +29,15 @@ class Naminator < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/naminator/releases/download/v0.3.0/naminator_Linux_x86_64.tar.gz"
-      sha256 "661437bfbc8a59e90284ccc58cbc70f4dad5bf44858e096d5b0372b30d828326"
+      url "https://github.com/babarot/naminator/releases/download/v0.3.1/naminator_Linux_x86_64.tar.gz"
+      sha256 "76e9b758e677a79e49e10960e682cb8a74703b5dfab9f133b3c7520bdfcc7490"
       define_method(:install) do
         bin.install "naminator"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/naminator/releases/download/v0.3.0/naminator_Linux_arm64.tar.gz"
-      sha256 "6799f89de470240f1e0dfcb00b78c7c6549d7e01beddd4ff592cfc74d3db1f29"
+      url "https://github.com/babarot/naminator/releases/download/v0.3.1/naminator_Linux_arm64.tar.gz"
+      sha256 "29d5074cadc0727188c94ef22a1650688d6875857390620efe7732c3ae2f9271"
       define_method(:install) do
         bin.install "naminator"
       end
