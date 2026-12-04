@@ -5,21 +5,21 @@
 class Xxsv < Formula
   desc "Show a CSV, TSV, LTSV or JSONL file as a table in the browser, kept up to date as you edit it"
   homepage "https://github.com/babarot/xxsv"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/babarot/xxsv/releases/download/v0.2.0/xxsv_darwin_amd64.tar.gz"
-      sha256 "dae76e3877976b7bd61846900e6009d1860e39006e5eaa87815b79f1e548fb85"
+      url "https://github.com/babarot/xxsv/releases/download/v0.3.0/xxsv_darwin_amd64.tar.gz"
+      sha256 "b918f0df568f401ff11c1498d1da434d5c4bdd8d756959887671f9158b53d830"
 
       define_method(:install) do
         bin.install "xxsv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/babarot/xxsv/releases/download/v0.2.0/xxsv_darwin_arm64.tar.gz"
-      sha256 "99368536dcca132679a62d331597aaf1eb7db8f1587b080f90fe97ac92f4a091"
+      url "https://github.com/babarot/xxsv/releases/download/v0.3.0/xxsv_darwin_arm64.tar.gz"
+      sha256 "be2de73303d1309e6a1913d8888c8391fffde6deb86fa0450bb14d436719f147"
 
       define_method(:install) do
         bin.install "xxsv"
@@ -29,15 +29,15 @@ class Xxsv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/xxsv/releases/download/v0.2.0/xxsv_linux_amd64.tar.gz"
-      sha256 "fd838d183f965a00665c7ab0b8d01c10b368f418d9ab52259dec4c04e754e027"
+      url "https://github.com/babarot/xxsv/releases/download/v0.3.0/xxsv_linux_amd64.tar.gz"
+      sha256 "7fa030b4b66feddaf8712413ab6bf4e74d8e1608f77c34965d0035fffcf3c5ab"
       define_method(:install) do
         bin.install "xxsv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/xxsv/releases/download/v0.2.0/xxsv_linux_arm64.tar.gz"
-      sha256 "e2c91608d67b2c86aa1c9076cf2bfa8ed0e7870b283682eba7a87353d77167ab"
+      url "https://github.com/babarot/xxsv/releases/download/v0.3.0/xxsv_linux_arm64.tar.gz"
+      sha256 "165c3ea146d28aac0ae13e151ef17ab59340dc738e7818dab5aaecf721bc4ddb"
       define_method(:install) do
         bin.install "xxsv"
       end
