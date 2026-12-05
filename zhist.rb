@@ -5,21 +5,21 @@
 class Zhist < Formula
   desc "Search your zsh history in place, by directory and by repository"
   homepage "https://github.com/babarot/zsh-history"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/babarot/zsh-history/releases/download/v0.5.0/zhist_Darwin_x86_64.tar.gz"
-      sha256 "b8f000e57e9379b147cd7e571c58acaeee300cc430eec4a20c30ed3953877031"
+      url "https://github.com/babarot/zsh-history/releases/download/v0.5.1/zhist_Darwin_x86_64.tar.gz"
+      sha256 "312c70565149c3fbc3c0a5af9891487d719d237bc07b97eadd811bb7831b45e9"
 
       define_method(:install) do
         bin.install "zhist"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/babarot/zsh-history/releases/download/v0.5.0/zhist_Darwin_arm64.tar.gz"
-      sha256 "9476cec8f3f3c46f6244dcc9c1b9944a725e6f17e74209e112540686a32de9f5"
+      url "https://github.com/babarot/zsh-history/releases/download/v0.5.1/zhist_Darwin_arm64.tar.gz"
+      sha256 "0ce49f14d2521bd3d1a6fa9c673d48873bac997056002f294eefe20c8b3a80d6"
 
       define_method(:install) do
         bin.install "zhist"
@@ -29,15 +29,15 @@ class Zhist < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/zsh-history/releases/download/v0.5.0/zhist_Linux_x86_64.tar.gz"
-      sha256 "de62aae8a66839d88f1a32fcd0d55af5e849406d482e4a1ec78a655f9f5f1464"
+      url "https://github.com/babarot/zsh-history/releases/download/v0.5.1/zhist_Linux_x86_64.tar.gz"
+      sha256 "f293008552f26e1ca706f8260ff5de379c90f00daf50c9270bd681a229971c68"
       define_method(:install) do
         bin.install "zhist"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/zsh-history/releases/download/v0.5.0/zhist_Linux_arm64.tar.gz"
-      sha256 "d85c41ed4d40681c3a36bfcc6ec6072ce898f2bae53bd0f4d143d835e498ea2c"
+      url "https://github.com/babarot/zsh-history/releases/download/v0.5.1/zhist_Linux_arm64.tar.gz"
+      sha256 "f482e62a089546027dfa60c927014f7e155b6d064453abb47eb128af9bf50b26"
       define_method(:install) do
         bin.install "zhist"
       end
