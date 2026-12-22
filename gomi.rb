@@ -5,21 +5,21 @@
 class Gomi < Formula
   desc "A Safer Alternative to the UNIX rm Command!"
   homepage "https://gomi.dev"
-  version "1.14.1"
+  version "1.14.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Darwin_x86_64.tar.gz"
-      sha256 "c977e1adf0ba07307d27d0806a20e193ccbf1427cea799942ff90a6fd722c941"
+      url "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Darwin_x86_64.tar.gz"
+      sha256 "47e50d7f82d37cad6026defde33c8183568f0209e8babcee84a5743750773178"
 
       define_method(:install) do
         bin.install "gomi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Darwin_arm64.tar.gz"
-      sha256 "2016034294dd049f47d4bdec804cffdd03ad2a605d264c15aadcf316ea085be1"
+      url "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Darwin_arm64.tar.gz"
+      sha256 "b117865953ab4e0cad179b431a90f7f601e70de218a3303a8c787e7c1eb83a5b"
 
       define_method(:install) do
         bin.install "gomi"
@@ -29,22 +29,22 @@ class Gomi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_x86_64.tar.gz"
-      sha256 "4e3fdcb938911057c8ffb24406c152c1a38e570f7dfa479a3d023593bfafbbd5"
+      url "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Linux_x86_64.tar.gz"
+      sha256 "6849335f9b401570cc8d0f83e7243742cef38a5ed6a30272cb9a5e4a51514741"
       define_method(:install) do
         bin.install "gomi"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_armv6.tar.gz"
-      sha256 "b210cb17a4d8952958d879ffe583ffc6df4cf76469bcdcb212e465077b7b2767"
+      url "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Linux_armv6.tar.gz"
+      sha256 "8536350fc7c2a5c61b54bcbdfbd03b3f8ada107742cd314a0120194db3e63ef0"
       define_method(:install) do
         bin.install "gomi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_arm64.tar.gz"
-      sha256 "1e8ba2f48331e3021bd9377f71738360bf4c2344224561e13dc9dba130fa71d2"
+      url "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Linux_arm64.tar.gz"
+      sha256 "908a244f0f53f612c08aefb9be4472b18ab18eaa51361e6b5d330c928d1fee96"
       define_method(:install) do
         bin.install "gomi"
       end
