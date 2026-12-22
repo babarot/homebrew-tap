@@ -5,13 +5,13 @@
 class RexWorkspaces < Formula
   desc "A Rex plugin that opens a session per Git repository and a tab per worktree"
   homepage "https://github.com/babarot/rex-workspaces"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.0/rex-workspaces_darwin_amd64.tar.gz"
-      sha256 "12b3e6e4916269d38cb79b7aa3c55f9be5c71b21cdec839c2982cee9edf467ab"
+      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.1/rex-workspaces_darwin_amd64.tar.gz"
+      sha256 "4bae57d6ba1a919341e080695fbd162ea8ddd41a44f25b5e1ebcc19e5dbf5af4"
 
       define_method(:install) do
         bin.install "rex-workspaces"
@@ -19,8 +19,8 @@ class RexWorkspaces < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.0/rex-workspaces_darwin_arm64.tar.gz"
-      sha256 "e487c8f28b7bcbbe63ef0405e7823abacd68b797d8da2652e90e3cb4f354a1db"
+      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.1/rex-workspaces_darwin_arm64.tar.gz"
+      sha256 "cfbcb31486aec6d1abf7f3b9cd7cdb55b3a8878b65daecc0000dcb199b7941f3"
 
       define_method(:install) do
         bin.install "rex-workspaces"
@@ -31,16 +31,16 @@ class RexWorkspaces < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.0/rex-workspaces_linux_amd64.tar.gz"
-      sha256 "38d2341af9b59d914f89abc9884c33bffa9e186e8bb3597eddd76f6e91415308"
+      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.1/rex-workspaces_linux_amd64.tar.gz"
+      sha256 "300b0407597b101df09138164c053ff626f251bbf3850b4df8e86aff802de8f5"
       define_method(:install) do
         bin.install "rex-workspaces"
         pkgshare.install "lua", "skills"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.0/rex-workspaces_linux_arm64.tar.gz"
-      sha256 "1fad79a51261fc6888e258c35ff701575616a0c7465a882662808fbb7a0272da"
+      url "https://github.com/babarot/rex-workspaces/releases/download/v0.4.1/rex-workspaces_linux_arm64.tar.gz"
+      sha256 "9cf6cd57044d01fa1b5d277cbcf021fd0d395afa60ac44f4a9fd447abc68087f"
       define_method(:install) do
         bin.install "rex-workspaces"
         pkgshare.install "lua", "skills"
