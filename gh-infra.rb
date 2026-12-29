@@ -5,21 +5,21 @@
 class GhInfra < Formula
   desc "A gh extension for infrastructure management"
   homepage "https://github.com/babarot/gh-infra"
-  version "0.26.1"
+  version "0.27.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/babarot/gh-infra/releases/download/v0.26.1/gh-infra_darwin_amd64.tar.gz"
-      sha256 "c267e991a1aa9ad29816d7a38570c7906521f1c52cb75ecc6e9046f2fc94984c"
+      url "https://github.com/babarot/gh-infra/releases/download/v0.27.1/gh-infra_darwin_amd64.tar.gz"
+      sha256 "4d4224dea41191b2c7e2d156013b64b21b0d901230baaaf34fbf1fdfa60adbe8"
 
       define_method(:install) do
         bin.install "gh-infra"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/babarot/gh-infra/releases/download/v0.26.1/gh-infra_darwin_arm64.tar.gz"
-      sha256 "4d37ac55d02a98165d545f70f089f844722ee10ad8df723eb1c858a86d54e66e"
+      url "https://github.com/babarot/gh-infra/releases/download/v0.27.1/gh-infra_darwin_arm64.tar.gz"
+      sha256 "ba8ec98dd3bf50c5e187c1dd6ea7a2796e13988b2a8e2998918a1210abc33413"
 
       define_method(:install) do
         bin.install "gh-infra"
@@ -29,15 +29,15 @@ class GhInfra < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/gh-infra/releases/download/v0.26.1/gh-infra_linux_amd64.tar.gz"
-      sha256 "3e5ac925220bba62d6f66217f541b5dd341737322657a549646bfe7760b736f0"
+      url "https://github.com/babarot/gh-infra/releases/download/v0.27.1/gh-infra_linux_amd64.tar.gz"
+      sha256 "901b10b0f7a1bd50a034a479d99663e7094a674e42139543c296ad8c553968c1"
       define_method(:install) do
         bin.install "gh-infra"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/gh-infra/releases/download/v0.26.1/gh-infra_linux_arm64.tar.gz"
-      sha256 "ff7c874af30197f52377ed76577d3068e3ccc97782934fa1bfaa09f8dcac2ed9"
+      url "https://github.com/babarot/gh-infra/releases/download/v0.27.1/gh-infra_linux_arm64.tar.gz"
+      sha256 "715210bf4e576cefc9f276e1905a171de99e6e8f3f66763fc47a4ab39fcec696"
       define_method(:install) do
         bin.install "gh-infra"
       end
