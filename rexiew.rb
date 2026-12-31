@@ -5,21 +5,21 @@
 class Rexiew < Formula
   desc "Review your coding agent's diff in Rex, and send your comments back to it"
   homepage "https://github.com/babarot/rexiew"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/babarot/rexiew/releases/download/v0.4.0/rexiew_darwin_amd64.tar.gz"
-      sha256 "fb6a1097da0160ce31f2ab74d5706b56d39e5b575acca5ef78914a9c40c3a8c4"
+      url "https://github.com/babarot/rexiew/releases/download/v0.4.1/rexiew_darwin_amd64.tar.gz"
+      sha256 "ee27d06df71b238e9269da1ab208add49ad64aeedb65cb08ef04ce820df960e9"
 
       define_method(:install) do
         bin.install "rexiew"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/babarot/rexiew/releases/download/v0.4.0/rexiew_darwin_arm64.tar.gz"
-      sha256 "d01b831fd0065ba199800baa4b9833c9f2e8d0a5ed42ecfc5d9823b3e2a17917"
+      url "https://github.com/babarot/rexiew/releases/download/v0.4.1/rexiew_darwin_arm64.tar.gz"
+      sha256 "d63f1c1c085ebc4b463f3fb2f8f35041df3095066797f5e630d7c0bb479799ad"
 
       define_method(:install) do
         bin.install "rexiew"
@@ -29,15 +29,15 @@ class Rexiew < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/rexiew/releases/download/v0.4.0/rexiew_linux_amd64.tar.gz"
-      sha256 "14df7b895f82ab0b84abc2509b9a5fa83e3c6ebdd1082730a9c0a19a82401106"
+      url "https://github.com/babarot/rexiew/releases/download/v0.4.1/rexiew_linux_amd64.tar.gz"
+      sha256 "b8fe2824cb82e906651a67ab0f521dcddb559e9e477f04c0ae6b2acdb672d0bd"
       define_method(:install) do
         bin.install "rexiew"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/babarot/rexiew/releases/download/v0.4.0/rexiew_linux_arm64.tar.gz"
-      sha256 "9fcd3f509bb7bfaba15426827f815802bf20ff86329fcdac887ac91d6340537a"
+      url "https://github.com/babarot/rexiew/releases/download/v0.4.1/rexiew_linux_arm64.tar.gz"
+      sha256 "65653f152115b368b617c6d31e0683596edecc6b56c28fe622fe865129aef2b7"
       define_method(:install) do
         bin.install "rexiew"
       end
